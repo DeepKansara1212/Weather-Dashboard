@@ -193,4 +193,4 @@ Only `VITE_`-prefixed variables are exposed to the browser by Vite. If you intro
 
 ---
 
-Built with ❤️ using React 18, Vite 7, Tailwind resets and Material UI.
+Built with ❤️ using React, Vite, Tailwind resets and Material UI.
